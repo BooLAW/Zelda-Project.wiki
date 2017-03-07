@@ -9,6 +9,8 @@ Since our game is a variation of The Legend of Zelda: A link to the past. All th
 
 Link with shield / Walking with shield / Link / In the water / Walking / Falling / Charging spin attack / Spin attack / Lifting and object / Pushing an object / Charge attack / Normal attack / Link with bow / Link with hammer / Link with wand / Link with boomerang / Link with hook / Link with bug net / Sword and shield variations	
 
+![](http://imgur.com/a/Awd0g)
+
 ### Npc's:
 King of hyrule / Princess Zelda / Guardian of the King / King Zora / Ganon / Flute’s boy father / Flute boy / Fortune teller / Bomb shopkeeper / Bottle merchant / Hooded shopkeeper / Inn keeper / Dwarven swordsmith’s / Darkworld shopkeeper / Darkworld fortune teller
 
