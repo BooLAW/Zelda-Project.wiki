@@ -1,4 +1,4 @@
-# Welcome to our wiki!
+# Welcome to TLoZ : A Dream To The Pastour wiki!
 
 We are a team of 7 students from the Upc who are working on a rogue like game keeping the essence of The Legend of Zelda a Link to the Past. 
 We hope you like it!!
