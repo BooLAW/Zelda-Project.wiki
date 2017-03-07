@@ -45,10 +45,4 @@ Boomerang, Door close, Chest opening, Fire,Menu close, Link hurt
 
 https://github.com/BooLAW/Zelda-Project/tree/master/Audio/Fx
 
-
-
-
-
-
-
-
+[**BACK TO HOMEPAGE**](https://github.com/BooLAW/Zelda-Project/wiki)
