@@ -26,6 +26,7 @@ Bomb soldier / Spear soldier / Sword soldier / Soldier / Bow soldier / Armos / S
 
 Fighter’s sword / Fighter’s shield / Green jerkin / Pegasus shoe’s / Power glove / Zora’s flippers / Bow and arrows / Boomerang / Hookshot / Bomb / Fire rod / Lantern / Magic hammer / Shovel / Flute / Bug catching net / Cane of somaria / Magic cape / Medicine of life / Medicine of magic / Small key / Big key / Map / Compass / Pendant of courage / Pendant of power / Pendant of wisdom
 
+![](http://imgur.com/9td2svP.png)
 
 All the maps are done with the tool named Tiled and since we don’t have any tileset we create them in photoshop in order to make everything match and work. Some examples of the tilesets are:
 
