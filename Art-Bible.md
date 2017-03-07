@@ -14,6 +14,8 @@ Link with shield / Walking with shield / Link / In the water / Walking / Falling
 ### Npc's:
 King of hyrule / Princess Zelda / Guardian of the King / King Zora / Ganon / Flute’s boy father / Flute boy / Fortune teller / Bomb shopkeeper / Bottle merchant / Hooded shopkeeper / Inn keeper / Dwarven swordsmith’s / Darkworld shopkeeper / Darkworld fortune teller
 
+![](http://imgur.com/craZsPn.png)
+
 ### Enemies and bosses:
 
 Bomb soldier / Spear soldier / Sword soldier / Soldier / Bow soldier / Armos / Stalfos / Buzz Blob / Hoarder / Sand crab / Octorok	/ Skullrope / Wizzrobe / Eyegore / Ball and chain trooper / Armos Knights / Lanmolas / Moldorm / Agahnim / Helmasaur King / Arrghus / Mothula / Blind the thief / kholdstare / Vitreous / Trinexx / Ganon
