@@ -1,5 +1,14 @@
 # About _TLoZ : A Dream To The Past_ wiki!     ![](http://imgur.com/HxkFE9Z.png)
 
+
+##Index
+[Art Bible](https://github.com/BooLAW/Zelda-Project/wiki/Art-Bible)    
+[Audio Bible](https://github.com/BooLAW/Zelda-Project/wiki/Audio-Bible)    
+[Code](https://github.com/BooLAW/Zelda-Project/wiki/Code)    
+[Analysis](https://github.com/BooLAW/Zelda-Project/wiki/General-Analysis)    
+[QA](https://github.com/BooLAW/Zelda-Project/wiki/QA)    
+[User Interface](https://github.com/BooLAW/Zelda-Project/wiki/User-Interface)    
+
 We are a team of 7 students from the Upc who are working on a rogue like game keeping the essence of The Legend of Zelda a Link to the Past. 
 We hope you like it!!
 
