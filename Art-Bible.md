@@ -1,4 +1,4 @@
-#Analysis of the mood
+## Analysis of the mood
 
 Since our game is a variation of The Legend of Zelda: A link to the past. All the entire game is based and made taking in count the mood and the sprites of it. Hyrule, the realm where is set the game is a magnificent paradise surrounded by big forests and high mountains. The innovation of this game is that creates new colourful and alive worlds with plenty of details. This aspects made the game very fluid and feel like it is a truly fantasy world. The art is done in a way that it feels like the fauna is friendly. However, it also feels like they are enemies.
 
@@ -9,161 +9,20 @@ Since our game is a variation of The Legend of Zelda: A link to the past. All th
 
 Link with shield / Walking with shield / Link / In the water / Walking / Falling / Charging spin attack / Spin attack / Lifting and object / Pushing an object / Charge attack / Normal attack / Link with bow / Link with hammer / Link with wand / Link with boomerang / Link with hook / Link with bug net / Sword and shield variations	
 
-Npc's:
-King of hyrule	
-Princess Zelda	
-Guardian of the King
-King Zora	
-Ganon	
-Flute’s boy father
-Flute boy	
-Fortune teller	
-Bomb shopkeeper	
-Bottle merchant
-Hooded shopkeeper
-Inn keeper	
-Dwarven swordsmith’s
-Darkworld shopkeeper	
-Darkworld fortune teller
+### Npc's:
+King of hyrule / Princess Zelda / Guardian of the King / King Zora / Ganon / Flute’s boy father / Flute boy / Fortune teller / Bomb shopkeeper / Bottle merchant / Hooded shopkeeper / Inn keeper / Dwarven swordsmith’s / Darkworld shopkeeper / Darkworld fortune teller
 
-Enemies and bosses:				Items:
+### Enemies and bosses:
 
-Bomb soldier	
+Bomb soldier / Spear soldier / Sword soldier / Soldier / Bow soldier / Armos / Stalfos / Buzz Blob / Hoarder / Sand crab / Octorok	/ Skullrope / Wizzrobe / Eyegore / Ball and chain trooper / Armos Knights / Lanmolas / Moldorm / Agahnim / Helmasaur King / Arrghus / Mothula / Blind the thief / kholdstare / Vitreous / Trinexx / Ganon
 
-Fighter’s sword	
+### Items:
 
-
-Spear soldier	
-
-Fighter’s shield	
-
-
-Sword soldier	
-
-Green jerkin	
-
-
-Soldier	
-
-Pegasus shoe’s	
-
-
-Bow soldier	
-
-Power glove	
-
-
-Armos	
-
-Zora’s flippers	
-
-
-Stalfos	
-
-Bow and arrows	
-
-
-Buzz Blob	
-
-Boomerang	
-
-
-Hoarder	
-
-Hookshot	
-
-
-Sand crab	
-
-Bomb	
-
-
-Octorok	
-
-Fire rod	
-
-
-Skullrope	
-
-Lantern	
-
-
-Wizzrobe	
-
-Magic hammer	
-
-
-Eyegore	
-
-Shovel	
-
-
-Ball and chain trooper	
-
-Flute	
-
-
-Armos Knights		
-Bug catching net	
-
-
-Lanmolas	
-
-Cane of somaria	
-
-
-Moldorm		
-Magic cape	
-
-
-Agahnim	
-
-Medicine of life	
-
-
-Helmasaur King	
-
-Medicine of magic	
-
-
-Arrghus	
-
-Small key	
-
-
-Mothula	
-
-Big key	
-
-
-Blind the thief	
-
-Map	
-
-
-kholdstare	
-
-Compass	
-
-
-Vitreous	
-
-Pendant of courage	
-
-
-Trinexx	
-
-Pendant of power	
-
-
-Ganon	
-
-Pendant of wisdom	
-
-// need to implement the image
+Fighter’s sword / Fighter’s shield / Green jerkin / Pegasus shoe’s / Power glove / Zora’s flippers / Bow and arrows / Boomerang / Hookshot / Bomb / Fire rod / Lantern / Magic hammer / Shovel / Flute / Bug catching net / Cane of somaria / Magic cape / Medicine of life / Medicine of magic / Small key / Big key / Map / Compass / Pendant of courage / Pendant of power / Pendant of wisdom
 
 
 All the maps are done with the tool named Tiled and since we don’t have any tileset we create them in photoshop in order to make everything match and work. Some examples of the tilesets are:
+
 •	Exteriors:
 
 ![](http://imgur.com/6SCX2PE.png)
