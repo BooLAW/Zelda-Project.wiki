@@ -5,7 +5,7 @@ We hope you like it!!
 
 * Team Leader: [Asier Arellano](https://github.com/axiermo)
 * Manager: [Guillem Arman] (https://github.com/GuillemArman)
-* Game Designer: [Pau Olive] https://github.com/rcpauor32
+* Game Designer: [Pau Olive] (https://github.com/rcpauor32)
 * Code: [Pau Bonet] (https://github.com/BooLAW)
 * UI: [Roger Busquets](https://github.com/rogerbusquets97)
 * Art & Audio: [Jan Fuentes](https://github.com/JanFuentes)
