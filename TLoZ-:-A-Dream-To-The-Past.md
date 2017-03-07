@@ -1,6 +1,5 @@
-# Welcome to TLoZ : A Dream To The Past wiki!
+# Welcome to TLoZ : A Dream To The Past wiki!     ![](http://imgur.com/HxkFE9Z.png)
 
-![](http://imgur.com/aF3S2RK)
 
 
 We are a team of 7 students from the Upc who are working on a rogue like game keeping the essence of The Legend of Zelda a Link to the Past. 
