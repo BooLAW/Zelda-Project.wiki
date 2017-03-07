@@ -1,4 +1,4 @@
-## AudioBible
+## Review
 
 The Legend of Zelda soundtrack was composed by Koji Kondo, who followed the Celtic/Folk genre for doing this soundtrack. We want to mix the LoT with a rogue-like game so first of all, we need to know that we will follow the essence of the Renaissance music. The principle game has a medieval look also in terms of music thanks to this style of music, so it’s the genre we need to look for.
 The game is divided in two parts: 
