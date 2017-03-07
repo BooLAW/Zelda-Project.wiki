@@ -133,3 +133,4 @@ v1.0: The 1.0 version will be the gold version, it will be the release the last 
 
 When the core of the game has been implemented into the project, we will start using AppVeyor to build the releases. This tool allows us to test that the code does compile, select a few elements to upload and upload directly to GitHub with different tags that allows for easy identification of the builds delivered.
 
+[**BACK TO HOMEPAGE**](https://github.com/BooLAW/Zelda-Project/wiki)
