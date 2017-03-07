@@ -29,7 +29,7 @@ From the technical point of view to achieve that we will use images for the icon
 
 The wireframe for the HUD will be like this: 
 
-![](http://imgur.com/gio0yhM)
+![](http://imgur.com/a/EcGv4.png)
 
 ##Inventory
 
