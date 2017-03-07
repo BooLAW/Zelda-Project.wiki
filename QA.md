@@ -21,4 +21,4 @@ The process does not vary much from the previous one, but now we are only focusi
 
 ![](http://i.imgur.com/taOUINR.png)
 
-[#BACK TO HOMEPAGE]()
+[**BACK TO HOMEPAGE](https://github.com/BooLAW/Zelda-Project/wiki)
