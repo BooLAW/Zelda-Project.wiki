@@ -20,3 +20,5 @@ At this point the game is fun, feedback is mostly positive and we are able to fo
 The process does not vary much from the previous one, but now we are only focusing on bug fixing. Every iteration should take from 2 to 3 days, an iteration process that will start from the beta release.
 
 ![](http://i.imgur.com/taOUINR.png)
+
+[#BACK TO HOMEPAGE]()
