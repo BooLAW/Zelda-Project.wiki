@@ -20,6 +20,8 @@ King of hyrule / Princess Zelda / Guardian of the King / King Zora / Ganon / Flu
 
 Bomb soldier / Spear soldier / Sword soldier / Soldier / Bow soldier / Armos / Stalfos / Buzz Blob / Hoarder / Sand crab / Octorok	/ Skullrope / Wizzrobe / Eyegore / Ball and chain trooper / Armos Knights / Lanmolas / Moldorm / Agahnim / Helmasaur King / Arrghus / Mothula / Blind the thief / kholdstare / Vitreous / Trinexx / Ganon
 
+![](http://imgur.com/ohuRhCn.png)
+
 ### Items:
 
 Fighter’s sword / Fighter’s shield / Green jerkin / Pegasus shoe’s / Power glove / Zora’s flippers / Bow and arrows / Boomerang / Hookshot / Bomb / Fire rod / Lantern / Magic hammer / Shovel / Flute / Bug catching net / Cane of somaria / Magic cape / Medicine of life / Medicine of magic / Small key / Big key / Map / Compass / Pendant of courage / Pendant of power / Pendant of wisdom
