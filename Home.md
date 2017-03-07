@@ -9,6 +9,8 @@
 [QA](https://github.com/BooLAW/Zelda-Project/wiki/QA)    
 [User Interface](https://github.com/BooLAW/Zelda-Project/wiki/User-Interface)    
 
+##About Us
+![](http://imgur.com/HxkFE9Z.png)
 We are a team of 7 students from the Upc who are working on a rogue like game keeping the essence of The Legend of Zelda a Link to the Past. 
 We hope you like it!!
 
