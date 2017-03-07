@@ -49,7 +49,8 @@ There are special name variables that will have always the same name:
 The other variables will be named all in lowercase and if they have more than one word use underscore to separate the words
 
 Example: “walkable_path_link” 
-	2.4 Braces: in C most people use the Kernighan and Ritchie format:
+	
+2.4 Braces: in C most people use the Kernighan and Ritchie format:
 if (x == true) { 
 Multiply(y,x) 
 } 
