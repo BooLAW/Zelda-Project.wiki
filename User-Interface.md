@@ -27,6 +27,9 @@ As in the original, the game will wait till any button is pressed to proceed wit
 
 From the technical point of view to achieve that we will use images for the icons and text areas for the numbers. 
 
+The wireframe for the HUD will be like this: 
+
+![](http://imgur.com/gio0yhM)
 
 ##Inventory
 
