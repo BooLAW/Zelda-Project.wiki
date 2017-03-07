@@ -3,101 +3,28 @@
 Since our game is a variation of The Legend of Zelda: A link to the past. All the entire game is based and made taking in count the mood and the sprites of it. Hyrule, the realm where is set the game is a magnificent paradise surrounded by big forests and high mountains. The innovation of this game is that creates new colourful and alive worlds with plenty of details. This aspects made the game very fluid and feel like it is a truly fantasy world. The art is done in a way that it feels like the fauna is friendly. However, it also feels like they are enemies.
 
 
-Sprites
+### Sprites
 
-Link:							NPC’s:
+Link:							
 
-Link with shield	
+Link with shield / Walking with shield / Link / In the water / Walking / Falling / Charging spin attack / Spin attack / Lifting and object / Pushing an object / Charge attack / Normal attack / Link with bow / Link with hammer / Link with wand / Link with boomerang / Link with hook / Link with bug net / Sword and shield variations	
 
+Npc's:
 King of hyrule	
-
-
-Walking with shield	
-
 Princess Zelda	
-
-
-Link	
-
-Guardian of the King	
-
-
-In the water	
-
+Guardian of the King
 King Zora	
-
-
-Walking	
-
 Ganon	
-
-
-Falling	
-
-Flute’s boy father	
-
-
-Charging spin attack	
-
+Flute’s boy father
 Flute boy	
-
-
-Spin attack	
-
 Fortune teller	
-
-
-Lifting and object	
-
 Bomb shopkeeper	
-
-
-Pushing an object	
-
-Bottle merchant	
-
-
-Charge attack	
-
-Hooded shopkeeper	
-
-
-Normal attack	
-
+Bottle merchant
+Hooded shopkeeper
 Inn keeper	
-
-
-Link with bow	
-
-Dwarven swordsmith’s	
-
-Link with hammer	
-
+Dwarven swordsmith’s
 Darkworld shopkeeper	
-
-
-Link with wand	
-
-Darkworld fortune teller	
-
-
-Link with boomerang	
-	
-
-Link with hook	
-	
-
-Link with bug net	
-	
-
-Sword variation	
-	
-
-Sword and shield variation	
-	
-
-Sword and shield variation	
-	
+Darkworld fortune teller
 
 Enemies and bosses:				Items:
 
