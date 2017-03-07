@@ -17,3 +17,4 @@ The game was released in 1991 in Japan and 1992 in North America and Europe. The
 
 The name A Link to the Past is a play on words with the name of the main character Link. This also refers to the fact that the history happens before the first two games. This suggests that the Link from A Link to the Past is not the same Link from the old games. The name of the game can cause a bit of confusion because Link does not travel in time, what he really does is travel across two different dimensions, the Dark World and the Light World.
 
+[**BACK TO HOMEPAGE**](https://github.com/BooLAW/Zelda-Project/wiki)
