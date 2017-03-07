@@ -256,4 +256,4 @@ This second animation of link attacking with his sword, has a perfect distributi
 
 ![](http://imgur.com/ZIo6W1p.png)
 
-
+[**BACK TO HOMEPAGE**](https://github.com/BooLAW/Zelda-Project/wiki)
