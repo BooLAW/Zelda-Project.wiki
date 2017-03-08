@@ -5,7 +5,8 @@
 [Art Bible](https://github.com/BooLAW/Zelda-Project/wiki/Art-Bible)    
 [Audio Bible](https://github.com/BooLAW/Zelda-Project/wiki/Audio-Bible)    
 [Code](https://github.com/BooLAW/Zelda-Project/wiki/Code)    
-[Analysis](https://github.com/BooLAW/Zelda-Project/wiki/General-Analysis)    
+[Analysis](https://github.com/BooLAW/Zelda-Project/wiki/General-Analysis)   
+https://github.com/BooLAW/Zelda-Project/wiki/Production-Plan 
 [QA](https://github.com/BooLAW/Zelda-Project/wiki/QA)    
 [User Interface](https://github.com/BooLAW/Zelda-Project/wiki/User-Interface)    
 
