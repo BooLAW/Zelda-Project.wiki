@@ -1,4 +1,4 @@
-##IceCrew - TloZ: A _Dream_ to the Past
+#IceCrew - TloZ: A _Dream_ to the Past
 
 Our hero wakes up in a world where he must fight endlessly against foes and villain in order to obtain the memoirs that make up Hyrule’s hard-fought history. Princess Zelda is one of many prisoners locked up in the evil lord Ganon, where Link will have to venture in order to pursue his mission. But worry not that may all of this be just a dream.
 
@@ -6,9 +6,9 @@ The Legend of Zelda: A dream to the Past is our take on the classic TLoZ: A link
 
 We are not leaving the essence of TLoZ series, puzzles will still be there playing either secondary of main roles while playing a certain type of dungeon, rewards through exploration will be there too, and more but sped up to fit a rogulike game pace.
 
-##KEY FEATURES
-#Game Pillars:
-**Fast-Paced Combat:**
+#KEY FEATURES
+##Game Pillars:
+###Fast-Paced Combat:
 As the player, the main obstacle to achieve the game’s win situation are the hordes of enemies he will encounter. As it is logic, the main mechanic for this game will be the Combat and the goal is to obtain and action based, fast-paced combat that makes the player focus on every move he will be doing but without losing the feel of competence nor challenge (Difficult increase as he gets to deeper levels). 
 
 **Repetition / Re-playability:**
