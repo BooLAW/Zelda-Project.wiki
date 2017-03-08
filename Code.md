@@ -29,12 +29,12 @@ Example: “ WorldToMap() ”
 ![](http://imgur.com/1XQIpP2.png)
 ![](http://imgur.com/kLnQPEm.png)
 
-2.2 Comments: in order to make the code easy to understand it will be very useful for us to know how the functions work and what is the optimal way to use it and also know what could break the function.
+2.2 **Comments**: in order to make the code easy to understand it will be very useful for us to know how the functions work and what is the optimal way to use it and also know what could break the function.
 
 Example: /* Here we will introduce a string in order to get the char with the bigger Ascii value, just the 256 first values, don’t use any other*/
 
 
-2.3 Variables: even if challenge it’s cool calling an integer variable “Cervantes_Book” it’s not an option. 
+2.3 **Variables**: even if challenge it’s cool calling an integer variable “Cervantes_Book” it’s not an option. 
 There are special name variables that will have always the same name:
  		
 2.3.1 Loop counters: we will use i, j and k when we use integer sizes to travel, and we will use it when we use pointer positions to do it.
@@ -47,7 +47,7 @@ The other variables will be named all in lowercase and if they have more than on
 
 Example: “walkable_path_link” 
 	
-2.4 Braces: in C most people use the Kernighan and Ritchie format:
+2.4 **Braces**: in C most people use the Kernighan and Ritchie format:
 if (x == true) { 
 Multiply(y,x) 
 } 
