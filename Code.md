@@ -18,7 +18,7 @@ Example: “Sprites Polish WiP”
 
 ###2.Code Style: 
 
-2.1 Functions: for the name use capital letters only in the beginning of a word, if there are functions that affect the same part of the code try to use a similar structure in both functions.
+2.1 **Functions**: for the name use capital letters only in the beginning of a word, if there are functions that affect the same part of the code try to use a similar structure in both functions.
 
 The target of a function is to do just one task, so we will use short functions that will only do one task, don’t try to do more than one thing in a function because smaller functions are more useful and adaptable for future features.
 
@@ -131,4 +131,5 @@ When the core of the game has been implemented into the project, we will start u
 #UML link
 Here i have brief explanation of how entities will work, the rest of the code will work around an own 2D engine.
 [*Entity Manager UML link*](http://imgur.com/z2cBQgE)
+
 [**BACK TO HOMEPAGE**](https://github.com/BooLAW/Zelda-Project/wiki)
