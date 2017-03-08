@@ -81,7 +81,7 @@ On each room there are from 1 to 4 Doorways and they are position on the center 
 Drops are entities that will grant an amount of items to the player when stepped on, then dissappearing. They are walkable by default.
 **-Bombs:** Placed and then explode after 3 seconds. Deal Power x 10 damage within 1 tile of the explosion on any direction. Can damage player (for 1 Hp).  
 **-Rupees:** Main in-game currency. Maintained after Death. Used to buy Objects in the Shop.  
-**-Hearts:* +1 HP (Unless already Max HP)  
+**-Hearts:** +1 HP (Unless already Max HP)  
 **-Life Potions:** +3 HP ("")  
 **-Arrows:** Use 1 every time the Bow is Shot. (Max 99)  
 **-Keys:** Use 1 when opening (Interacting) a Locked Chest.  
@@ -118,3 +118,10 @@ All weapons can be found as if they were upgrades. In-detail look in Weapons sec
 ###Grab & Throw:### The Player will be able to grab _grabbable_ entities and throw them afterwards (by _interacting_).
 ###Puzzles:### In order to break the combat cycle, but without slowing the action flow. The puzzles will act as aeither tension relievers.
 ![](http://i.imgur.com/T0L5hPk.png)
+
+##Entities
+Entities are the elemnts that fill the world map.
+###Objects
+**-Interactables:** These objects can be interacte with by the player.
++**-Breakable:** They can be destroued by x number of damage. Might give _Drops_ regardign a certain probability from the drops list.  
++***Movable:** They can be _Pushed_ by the Player.  
