@@ -9,7 +9,7 @@
 [Code](https://github.com/BooLAW/Zelda-Project/wiki/Code)  
 [QA](https://github.com/BooLAW/Zelda-Project/wiki/QA)  
 [Production Plan](https://github.com/BooLAW/Zelda-Project/wiki/Production-Plan)  
-
+[GDD](https://github.com/BooLAW/Zelda-Project/wiki/Game-Design-Document)
 
 ##About The Legend of Zelda: A Link to the past.
 ![](http://imgur.com/vFCrmpy.png)
