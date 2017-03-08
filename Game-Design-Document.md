@@ -46,3 +46,32 @@ The camera will follow the player until one of the borders of the camera reach o
 Changing rooms will be through doors or stairs (inside the dungeon), when the player changes the room the screen will fade to black, and then the next scene will be displayed. 
 
 In the overworld when the player reaches a border of the screen that connects with another chunk of the map, the camera will follow the player to the next chunk.
+
+###Death
+Player dies if their current Hp is dropped to 0 or less.
+Whenever the Player dies, he will lose ALL upgrades and weapons as well as Stats Modifiers and drops (Back to the original state) EXCEPT for the RUPEES and BOSS KEYS.
+Player will lose half of the rupees on death and keep all of them if the dungeon is completed (no death).
+Character will be sent again to ‘Link’s House’ scene on the Overworld.
+
+##Blocks
+Blocks are map pieces that will be implemented through Tiled.
+###-Walkable:  
+This Blocks can be naturally stepped in by any Entity.  
+They will not trigger any collision.  
+Variable Sizes.  
+
+###-Unwalkable:
+This Blocks cannot be stepped in by the Player.
+They will trigger Block-Type Collisions.  
+**-Tall Blocks:**  
+These Blocks can't be stepped on by any entity.  
+Size = n x 2  
+**-Short Blocks**  
+These Blocks can't be steppd on by the player but are walkable for Flying Entities.  
+Size = n x 1  
+
+[imgur](blob:http://imgur.com/e787d1d9-0a86-43de-b736-2bd4ada3b284)
+
+###-Doorways:
+Doorways are a special type of block. They are Walkable blocks that trigger Phasing events.  
+On each room there are from 1 to 4 Doorways and they are position on the center of the Top, Roght, Bottom or Left _walls_ of each room.
