@@ -122,6 +122,7 @@ All weapons can be found as if they were upgrades. In-detail look in Weapons sec
 ##Entities
 Entities are the elemnts that fill the world map.
 ###Objects
-**-Interactables:** These objects can be interacte with by the player.
-+**-Breakable:** They can be destroued by x number of damage. Might give _Drops_ regardign a certain probability from the drops list.  
-+***Movable:** They can be _Pushed_ by the Player.  
+####-Interactables
+These objects can be interacte with by the player.
+**-Breakable:** They can be destroued by x number of damage. Might give _Drops_ regardign a certain probability from the drops list.  
+**Movable:** They can be _Pushed_ by the Player.  
