@@ -89,22 +89,22 @@ Drops are entities that will grant an amount of items to the player when stepped
 
 ###Upgrades:
 Upgrades are a type of entity that will be found in some rooms. THis entities stack on the player and grant several effects on him. On the room design the upgrade position will be pre-generated but the upgrades id will be randomly generated.
-**-Heart Container:** +1 Hp Max
-**-Power Gauntlet:** +1 Power
-**-Golden Gauntlet:**  +2 Power -1 Speed
-**-Pegasus Boots:** +1 Speed
-**-Magic Mirror:** Switches Hp value for Power Value.
-**-The Compass:** Shows Stairs’ Room on minimap
-**-Dungeon’s Map:** Shows all minimap
-**-Mudora’s Book:** Inmune to the first hit on a single floor
-**-Mysterious Dust:** 1 random stat goes +1 or -1 (%50)
-**-Odd Mushroom:** Shuffles all stats.
-**-Magic Cape:** Player is Invisible until first attack (he can’t be damaged or targeted) Link appears as the shadow sprite on the ground.
-**-Superbomb:** Bombs’ range *2
-**-Magic Hammer:** Player’s attacks can break breakables.
-**-Hylian Shield:** Same as Sword but Blocks incoming projectiles from the current direction.
-**-Upgraded Bag of Rupees:** Rupee Limit to 300
-All weapons can be found as if they were upgrades. In-detail look in Weapons section.
+**-Heart Container:** +1 Hp Max  
+**-Power Gauntlet:** +1 Power  
+**-Golden Gauntlet:**  +2 Power -1 Speed  
+**-Pegasus Boots:** +1 Speed  
+**-Magic Mirror:** Switches Hp value for Power Value.  
+**-The Compass:** Shows Stairs’ Room on minimap  
+**-Dungeon’s Map:** Shows all minimap  
+**-Mudora’s Book:** Inmune to the first hit on a single floor  
+**-Mysterious Dust:** 1 random stat goes +1 or -1 (%50)  
+**-Odd Mushroom:** Shuffles all stats.  
+**-Magic Cape:** Player is Invisible until first attack (he can’t be damaged or targeted) Link appears as the shadow sprite on the ground.  
+**-Superbomb:** Bombs’ range *2  
+**-Magic Hammer:** Player’s attacks can break breakables.  
+**-Hylian Shield:** Same as Sword but Blocks incoming projectiles from the current direction.  
+**-Upgraded Bag of Rupees:** Rupee Limit to 300  
+All weapons can be found as if they were upgrades. In-detail look in Weapons section.  
 
 ##Weapons
 ![](http://i.imgur.com/2uTuU38.png)
