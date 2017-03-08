@@ -1,4 +1,4 @@
-# Welcome to _TLoZ : A Dream To The Past_ wiki!     ![](http://i.imgur.com/x4hmfuI.png)
+# Welcome to _TLoZ : A Dream To The Past_ !     ![](http://i.imgur.com/x4hmfuI.png)
 
 
 ##Index
