@@ -1,2 +1,21 @@
 ##IceCrew - TloZ: A _Dream_ to the Past
 
+Our hero wakes up in a world where he must fight endlessly against foes and villain in order to obtain the memoirs that make up Hyrule’s hard-fought history. Princess Zelda is one of many prisoners locked up in the evil lord Ganon, where Link will have to venture in order to pursue his mission. But worry not that may all of this be just a dream.
+
+The Legend of Zelda: A dream to the Past is our take on the classic TLoZ: A link to the Past, where the core of the game will shift towards a more fast-paced, crammed with action style of game while maintaining the essence that makes TLoZ game. Fans as we are of roguelike games such as The Binding of Isaac, Enter the Gungeon , Roguelight and many more, we feel that the pace that TLoZ games can be pumped up a little bit in order to appeal to a different, more action driven demographic. 
+
+We are not leaving the essence of TLoZ series, puzzles will still be there playing either secondary of main roles while playing a certain type of dungeon, rewards through exploration will be there too, and more but sped up to fit a rogulike game pace.
+
+##KEY FEATURES
+#Game Pillars:
+**Fast-Paced Combat:**
+As the player, the main obstacle to achieve the game’s win situation are the hordes of enemies he will encounter. As it is logic, the main mechanic for this game will be the Combat and the goal is to obtain and action based, fast-paced combat that makes the player focus on every move he will be doing but without losing the feel of competence nor challenge (Difficult increase as he gets to deeper levels). 
+
+**Repetition / Re-playability:**
+Another key element for this title is the possibility (and almost liability) is to be repeating the action over and over. Since this is a thing, it must be assured that no action is either too boring or too exhausting to maintain the engagement. Interference on gameplay must be as short as possible and there must be a reward after every time (or x times) the action is repeated.
+
+**Exploration:**
+The player must be engaged to look for secondary paths, alternative or additional rewards, ... Anything that implies straightening out of the main (or fastest) route.
+
+**(Re)Collection:**
+Player must look to improve his odds of surviving, to do so he must be engaged to collect several items and booster/upgrades. Recollecting must be an essential part of the fun and also the progress, but it should be possible to complete the game with few items. 
