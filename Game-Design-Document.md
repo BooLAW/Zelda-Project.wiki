@@ -110,11 +110,14 @@ All weapons can be found as if they were upgrades. In-detail look in Weapons sec
 ![](http://i.imgur.com/2uTuU38.png)
 
 ##Mechanics
-###Attack:### Player will be able to attack, which will use the equipped weapon to deal damage to Enemies and Breakable Entities equal to the Charaters' Power x Weapons' PMult at the weapon's frequency (AtSpd) at a stablished Range.
-###Move:### The player is able to move around the map in 8 directions (North, East, South, West and combinations of the ones mentioned before).
+###Attack:
+Player will be able to attack, which will use the equipped weapon to deal damage to Enemies and Breakable Entities equal to the Charaters' Power x Weapons' PMult at the weapon's frequency (AtSpd) at a stablished Range.
+###Move:
+The player is able to move around the map in 8 directions (North, East, South, West and combinations of the ones mentioned before).
 ###Interact:
+The Player is able to approach different Entities and interact with them (talk, activate,...) in order to trigger various events.   
 ###Buy: 
-The player will be able to buy items having to exchange its earned rupees. **3.8 Store** in-detail explanation.   
+The player will be able to buy items having to exchange its earned rupees. **Store** in-detail explanation.   
 ###Push Objects: 
 Pushed by simple collision. This only applies to _movable_ Blocks. Mostly used in puzzles, it does not allow for diagonal movement.   
 ###Grab & Throw: 
@@ -165,3 +168,46 @@ When an enmy is killed, there's a chance for it to drop one _Drop_ randomly.
 Enemies will spawn inside rooms when the player enters them for the first time. Enemies spawned will be determined by th epre-generated room.
 
 #####Enemy Types
+![](http://i.imgur.com/9fF9I1d.png)
+
+##Store
+During the game whenever the player is killed, rupees that he has gained are divided by two and will lose all upgrades and weapons. If the player wins, rupees, upgrades and weapons are maintained.  
+With rupees the player will be able to buy upgrades and weapons in the store building on the _Overworld_. 
+
+##Levels
+Level design is still on progress, but here’s the main features that will be in each kind of level.
+###Overworld
+The overworld will work as a HUB, connecting the dungeon, the store and the character’s home. 
+###Dungeon Levels
+Inside each dungeon there will be different floor created by several rooms, inside those levels there may be some puzzles (will be designed with the level), enemies with a simple AI, and items, rupees, lives...
+Rooms are pre generated from .xml files but the items inside will be randomly appearing (with some exceptions) on already given locations
+###Link's Home
+Link’s home will act as a respawn after death or win, so will be the beginning point for the game. 
+
+#Story
+At the beginning of the game Link has a dream in which he sees princess Zelda in danger. (so the objective is given to the player from the very beginning). When Link arrives to Zelda’s castle discovers that it has been overtaken by monsters. Whenever the player is killed, everything will be considered as a dream, so the cycle won’t end until Link rescues princess Zelda from Ganon and Save Hyrule from that eternal cycle. 
+
+#Controls
+##Move:
+**W:** Up  
+**A:** Left  
+**S:** Down  
+**D:** Right  
+
+##Attack:
+**Up Arrow Key:** Up   
+**Left Arrow Key:** Left    
+**Down Arrow Key:** Down   
+**Right Arrow Key:** Right   
+**Q:** Change Weapon to previous  
+**E:** Change Weapon to next  
+
+##Use:
+**Spacebar:** Use Bomb  
+
+##Interact:
+**C:** Talk, Opne Chests, Grab,...   
+
+##UI:
+**Left Shift:** Open Inventory  
+**P:** Pause  
