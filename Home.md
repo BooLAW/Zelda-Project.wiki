@@ -2,14 +2,15 @@
 
 
 ##Index
-[Art Bible](https://github.com/BooLAW/Zelda-Project/wiki/Art-Bible)  
-[Audio Bible](https://github.com/BooLAW/Zelda-Project/wiki/Audio-Bible)  
-[Code](https://github.com/BooLAW/Zelda-Project/wiki/Code)  
 [Analysis](https://github.com/BooLAW/Zelda-Project/wiki/General-Analysis)  
-[Production Plan](https://github.com/BooLAW/Zelda-Project/wiki/Production-Plan)  
+[User Interface](https://github.com/BooLAW/Zelda-Project/wiki/User-Interface) 
+[Audio Bible](https://github.com/BooLAW/Zelda-Project/wiki/Audio-Bible)  
+[Art Bible](https://github.com/BooLAW/Zelda-Project/wiki/Art-Bible)  
+[Code](https://github.com/BooLAW/Zelda-Project/wiki/Code)  
 [QA](https://github.com/BooLAW/Zelda-Project/wiki/QA)  
-[User Interface](https://github.com/BooLAW/Zelda-Project/wiki/User-Interface)  
+[Production Plan](https://github.com/BooLAW/Zelda-Project/wiki/Production-Plan)  
 
+ 
 ##About Us
 ![](http://i.imgur.com/bkGtznL.png)
 We are a team of 7 students from the Upc who are working on a rogue like game keeping the essence of The Legend of Zelda a Link to the Past. 
