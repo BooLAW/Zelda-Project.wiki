@@ -19,6 +19,7 @@ https://github.com/BooLAW/Zelda-Project/tree/master/Audio/Music
 Not losing the essence of Zelda does not mean that we are not going to use different soundtracks. Some of them are covers and arrangements of the original ones so the player will notice that is playing a game like Zelda but not the original one.
 On the second part (where all the action happens), all the music of the dungeons are versions of the original. We decided that it is where the rogue-like feeling needs to appear. A good example would be the main theme played with the rock genre. 
 There will be also different rooms where the music will be exactly as the original though.
+Any kind of track that doesn't has this medieval style should not be on the game.
 
 Here there are some screenshots of the second part of the game:
 
