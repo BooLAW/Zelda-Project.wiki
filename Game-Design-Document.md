@@ -11,11 +11,30 @@ We are not leaving the essence of TLoZ series, puzzles will still be there playi
 ###Fast-Paced Combat:
 As the player, the main obstacle to achieve the game’s win situation are the hordes of enemies he will encounter. As it is logic, the main mechanic for this game will be the Combat and the goal is to obtain and action based, fast-paced combat that makes the player focus on every move he will be doing but without losing the feel of competence nor challenge (Difficult increase as he gets to deeper levels). 
 
-**Repetition / Re-playability:**
+###Repetition / Re-playability:
 Another key element for this title is the possibility (and almost liability) is to be repeating the action over and over. Since this is a thing, it must be assured that no action is either too boring or too exhausting to maintain the engagement. Interference on gameplay must be as short as possible and there must be a reward after every time (or x times) the action is repeated.
 
-**Exploration:**
+###Exploration:
 The player must be engaged to look for secondary paths, alternative or additional rewards, ... Anything that implies straightening out of the main (or fastest) route.
 
-**(Re)Collection:**
+###(Re)Collection:
 Player must look to improve his odds of surviving, to do so he must be engaged to collect several items and booster/upgrades. Recollecting must be an essential part of the fun and also the progress, but it should be possible to complete the game with few items. 
+
+#Gameplay
+##Player
+###Stats
+**-Power:**Determines Attack damage towards enemies.
+**-Speed:**Determines the Player's movement speed.
+**-Max Hp:**Determines the Player's maximum hit points.
+
+###Inventory
+**-Bombs** Max 09
+**-Rupees** Max 99 **->** 300 w\Upgraded Back of rupees
+**-Arrows** Max 99
+**-Keys** Max 99
+**-Boss Keys**
+
+###Base Stats
+**-P:** 1 (min 0.3 - max 999)
+**-MaxHP:** 3 (min 1 - max 20)
+**-S:** 2 (min - max 4)
