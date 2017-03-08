@@ -100,7 +100,7 @@ Upgrades are a type of entity that will be found in some rooms. THis entities st
 **-Mysterious Dust:** 1 random stat goes +1 or -1 (%50)  
 **-Odd Mushroom:** Shuffles all stats.  
 **-Magic Cape:** Player is Invisible until first attack (he can’t be damaged or targeted) Link appears as the shadow sprite on the ground.  
-**-Superbomb:** Bombs’ range *2  
+**-Superbomb:** Bombs’ range x 2  
 **-Magic Hammer:** Player’s attacks can break breakables.  
 **-Hylian Shield:** Same as Sword but Blocks incoming projectiles from the current direction.  
 **-Upgraded Bag of Rupees:** Rupee Limit to 300  
@@ -108,3 +108,13 @@ All weapons can be found as if they were upgrades. In-detail look in Weapons sec
 
 ##Weapons
 ![](http://i.imgur.com/2uTuU38.png)
+
+##Mechanics
+###Attack:### Player will be able to attack, which will use the equipped weapon to deal damage to Enemies and Breakable Entities equal to the Charaters' Power x Weapons' PMult at the weapon's frequency (AtSpd) at a stablished Range.
+###Move:### The player is able to move around the map in 8 directions (North, East, South, West and combinations of the ones mentioned before).
+###Interact:###
+###Buy:### The player will be able to buy items having to exchange its earned rupees. **3.8 Store** in-detail explanation.
+###Push Objects:### Pushed by simple collision. This only applies to _movable_ Blocks. Mostly used in puzzles, it does not allow for diagonal movement.
+###Grab & Throw:### The Player will be able to grab _grabbable_ entities and throw them afterwards (by _interacting_).
+###Puzzles:### In order to break the combat cycle, but without slowing the action flow. The puzzles will act as aeither tension relievers.
+![](http://i.imgur.com/T0L5hPk.png)
