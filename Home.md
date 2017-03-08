@@ -3,7 +3,7 @@
 
 ##Index
 [Analysis](https://github.com/BooLAW/Zelda-Project/wiki/General-Analysis)  
-[User Interface](https://github.com/BooLAW/Zelda-Project/wiki/User-Interface) 
+[User Interface](https://github.com/BooLAW/Zelda-Project/wiki/User-Interface)   
 [Audio Bible](https://github.com/BooLAW/Zelda-Project/wiki/Audio-Bible)  
 [Art Bible](https://github.com/BooLAW/Zelda-Project/wiki/Art-Bible)  
 [Code](https://github.com/BooLAW/Zelda-Project/wiki/Code)  
