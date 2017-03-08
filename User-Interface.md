@@ -10,6 +10,15 @@ In order to preserve the Zelda style we won’t make any aesthetic changes in UI
 
 As in the original, the game will wait till any button is pressed to proceed with the game. This screen will be displayed with the correspondent audio. 
 
+##Home Screen
+
+![](http://imgur.com/HW1kqtY)
+
+This are the options that the player will found in the home screen.
+* Continue: to keep playing to a previously saved game.
+* New Game: to begin playing
+* Quit to quit the game
+* This screen will be displayed after the main screen.
 
 
 ##HUD & Minimap
