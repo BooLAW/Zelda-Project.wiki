@@ -132,7 +132,7 @@ Entities are the elemnts that fill the world map.
 ####Interactables
 These objects can be interacte with by the player.    
 **-Breakable:** They can be destroued by x number of damage. Might give _Drops_ regardign a certain probability from the drops list.   
-**Movable:** They can be _Pushed_ by the Player.   
+**-Movable:** They can be _Pushed_ by the Player.   
 **-Grabbable:** These Entities can be _Grabbed & Thrown_.  
 **-Usable:** Can be _Interacted_ with.
 ![](http://i.imgur.com/04PQFQr.png)
@@ -145,7 +145,7 @@ These objects can be interacte with by the player.
 **-Flying(true - false):** Bool that determines if they can over _Unwalkable Short_ blocks.   
 
 ####Dealing Damage
-Enemies will be dealing damage to the player (substracting HP). There are 2 main types of attack:
+Enemies will be dealing damage to the player (substracting HP). There are 2 main types of attack:   
 **-Melee:** Damage dealth by contacte (Enemy - Player collision)   
 **-Projectile:** Damage dealt on contact to projectiles (ranged attack) shot bu the enemy (Enemy Projectile - Player collision)   
 
