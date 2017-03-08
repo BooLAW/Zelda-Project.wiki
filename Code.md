@@ -4,11 +4,11 @@
 
 ###1.Github:
 
-○	Commit Name: the name of the commit has to be self explanatory, and needs to explain the area of work and see if it’s a WiP* commit or a TF* commit specifying it at the end of the commit name.
+○	**Commit Name**: the name of the commit has to be self explanatory, and needs to explain the area of work and see if it’s a WiP* commit or a TF* commit specifying it at the end of the commit name.
 
 Example: “Sprites Polish WiP”
 
-○	Commit Description: Explain with detail what’s done in the commit, use “-” if there is more than one issue in the commit.
+○	**Commit Description**: Explain with detail what’s done in the commit, use “-” if there is more than one issue in the commit.
 	
 	Example: 	- Now App works with list
 			- Erased p2List includes in Map and Textures headers
