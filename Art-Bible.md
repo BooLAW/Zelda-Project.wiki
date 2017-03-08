@@ -2,7 +2,13 @@
 
 Since our game is a variation of The Legend of Zelda: A link to the past. All the entire game is based and made taking in count the mood and the sprites of it. Hyrule, the realm where is set the game is a magnificent paradise surrounded by big forests and high mountains. The innovation of this game is that creates new colourful and alive worlds with plenty of details. This aspects made the game very fluid and feel like it is a truly fantasy world. The art is done in a way that it feels like the fauna is friendly. However, it also feels like they are enemies.
 
-## Color palette
+## Colour palette
+
+The game A Link to the Past uses a colour palette that fits perfectly in the world because is made of non striking colours. The colours used are chosen wisely because they aren't dark wither striking. This makes the players feel like they are in a world where fantasy exists, but even if there's fantasy, this type of palette makes you know that there is also problems and features that they aren't so much for children. For example, the princess that is kidnapped or the Kingdom of Hyrule being destroyed or in problems because of the enemies. The importance of creating and choosing a colour palette is big if you want to create a perfect mood and ambientation.
+
+![](http://imgur.com/4QAK9IF.png)
+
+The original game utilizes two diferent worlds, the Light world and the Dark world. We can see the difference of colours in both. The Light world at the left utilizes mostly the green and it's variations. This makes the world feel like is more alive. However, the Dark world uses the brown to make the player feel like he is in a world where there's no vegetation and is arid.
 
 ![](http://imgur.com/9MSsrl5.png)
 
