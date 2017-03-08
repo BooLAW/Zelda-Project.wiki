@@ -211,3 +211,5 @@ At the beginning of the game Link has a dream in which he sees princess Zelda in
 ##UI:
 **Left Shift:** Open Inventory  
 **P:** Pause  
+
+[**BACK TO HOMEPAGE**](https://github.com/BooLAW/Zelda-Project/wiki)
