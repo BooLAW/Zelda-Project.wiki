@@ -13,6 +13,7 @@
 
 ##About The Legend of Zelda: A Link to the past.
 ![](http://imgur.com/vFCrmpy.png)
+
 In **_The Legend of Zelda: A Link to the past_** the player plays as Link, a brave warrior who will began a journey to rescue Zelda, defeat Ganon and save Hyrule. In this 3/4 top-view game player, as Link, will travel not only across lands, but also across dimensions, you will get to explore Hyrule in its default dimension and in the dark dimension in order to complete your duty. 
 
 
