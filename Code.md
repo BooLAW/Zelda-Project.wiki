@@ -1,7 +1,4 @@
 #Code Technical Document
-Tech Document: UML, code style, target hardware, branching policy,
-
-version list, changelist and build delivery method.
 
 
 
@@ -75,7 +72,7 @@ v0.5: Implement the Boss
 
 v0.6: Implement the town(the logic) and the store.
 
-v0.7: Implement cooperative mode(someone that follow you but the camera is guided by link)
+v0.7: Implement cooperative mode(someone that follows you but the camera is guided by link)
 
 v0.8: AI
 
@@ -87,9 +84,7 @@ v1.0: The 1.0 version will be the gold version, it will be the release the last 
 
 
 ###4.Performance Budgets 
-frames i temps d’execució destinats a cada secció del joc
-*decidir a quans frames l’executem
-*repartir els ms per tasca
+In order to keep the game working properly we have to set how the engine is going to work and use the performance resources, to keep our game working around the 80 FPS, to do that we have to cap the work that every module does.
 
 ###5.Target Hardware: 
 
