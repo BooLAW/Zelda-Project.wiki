@@ -3,12 +3,12 @@
 
 ##Index
 [Art Bible](https://github.com/BooLAW/Zelda-Project/wiki/Art-Bible)  
-[Audio Bible](https://github.com/BooLAW/Zelda-Project/wiki/Audio-Bible)
-[Code](https://github.com/BooLAW/Zelda-Project/wiki/Code)
-[Analysis](https://github.com/BooLAW/Zelda-Project/wiki/General-Analysis)
-[Production Plan](https://github.com/BooLAW/Zelda-Project/wiki/Production-Plan)
-[QA](https://github.com/BooLAW/Zelda-Project/wiki/QA)
-[User Interface](https://github.com/BooLAW/Zelda-Project/wiki/User-Interface)
+[Audio Bible](https://github.com/BooLAW/Zelda-Project/wiki/Audio-Bible)  
+[Code](https://github.com/BooLAW/Zelda-Project/wiki/Code)  
+[Analysis](https://github.com/BooLAW/Zelda-Project/wiki/General-Analysis)  
+[Production Plan](https://github.com/BooLAW/Zelda-Project/wiki/Production-Plan)  
+[QA](https://github.com/BooLAW/Zelda-Project/wiki/QA)  
+[User Interface](https://github.com/BooLAW/Zelda-Project/wiki/User-Interface)  
 
 ##About Us
 ![](http://i.imgur.com/bkGtznL.png)
