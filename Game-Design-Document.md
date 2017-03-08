@@ -112,17 +112,56 @@ All weapons can be found as if they were upgrades. In-detail look in Weapons sec
 ##Mechanics
 ###Attack:### Player will be able to attack, which will use the equipped weapon to deal damage to Enemies and Breakable Entities equal to the Charaters' Power x Weapons' PMult at the weapon's frequency (AtSpd) at a stablished Range.
 ###Move:### The player is able to move around the map in 8 directions (North, East, South, West and combinations of the ones mentioned before).
-###Interact:###
-###Buy:### The player will be able to buy items having to exchange its earned rupees. **3.8 Store** in-detail explanation.
-###Push Objects:### Pushed by simple collision. This only applies to _movable_ Blocks. Mostly used in puzzles, it does not allow for diagonal movement.
-###Grab & Throw:### The Player will be able to grab _grabbable_ entities and throw them afterwards (by _interacting_).
-###Puzzles:### In order to break the combat cycle, but without slowing the action flow. The puzzles will act as aeither tension relievers.
+###Interact:
+###Buy: 
+The player will be able to buy items having to exchange its earned rupees. **3.8 Store** in-detail explanation.   
+###Push Objects: 
+Pushed by simple collision. This only applies to _movable_ Blocks. Mostly used in puzzles, it does not allow for diagonal movement.   
+###Grab & Throw: 
+The Player will be able to grab _grabbable_ entities and throw them afterwards (by _interacting_).   
+###Puzzles: 
+In order to break the combat cycle, but without slowing the action flow. The puzzles will act as aeither tension relievers.   
 ![](http://i.imgur.com/T0L5hPk.png)
 
 ##Entities
 Entities are the elemnts that fill the world map.
 ###Objects
-####-Interactables
-These objects can be interacte with by the player.
-**-Breakable:** They can be destroued by x number of damage. Might give _Drops_ regardign a certain probability from the drops list.  
-**Movable:** They can be _Pushed_ by the Player.  
+####Interactables
+These objects can be interacte with by the player.    
+**-Breakable:** They can be destroued by x number of damage. Might give _Drops_ regardign a certain probability from the drops list.   
+**Movable:** They can be _Pushed_ by the Player.   
+**-Grabbable:** These Entities can be _Grabbed & Thrown_.  
+**-Usable:** Can be _Interacted_ with.
+![](http://i.imgur.com/04PQFQr.png)
+
+###Enemies
+####Stats
+**-Power:** defines how much damage they deal to the player.   
+**-HP:** defines how much they can tak ebfore dying.   
+**-Speed:** defines how many tiles/sec they will be able to move.   
+**-Flying(true - false):** Bool that determines if they can over _Unwalkable Short_ blocks.   
+
+####Dealing Damage
+Enemies will be dealing damage to the player (substracting HP). There are 2 main types of attack:
+**-Melee:** Damage dealth by contacte (Enemy - Player collision)   
+**-Projectile:** Damage dealt on contact to projectiles (ranged attack) shot bu the enemy (Enemy Projectile - Player collision)   
+
+####AI
+Each type of enemy will have its own (simple) AI.
+#####Movement
+**-Follow Path:** Enemy follows a pre-given path. They can handle a List of Pahts to follow.  
+**-Chase Player:** Pathfinding to the Player's position.    
+**-Chase + Keep Distance:** Pathfinding to a certain range of th ePlayer.   
+**-No Move:** pretty self-explanatory
+
+#####Attack
+Melee Attacks won't need AI
+**-Shoot to Player:** Projectiles shot to the Player's location when reaching a certain distance towards him.   
+
+#####Rewards
+When an enmy is killed, there's a chance for it to drop one _Drop_ randomly.
+
+#####Spawn
+Enemies will spawn inside rooms when the player enters them for the first time. Enemies spawned will be determined by th epre-generated room.
+
+#####Enemy Types
