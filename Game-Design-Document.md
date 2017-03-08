@@ -38,3 +38,11 @@ Player must look to improve his odds of surviving, to do so he must be engaged t
 **-P:** 1 (min 0.3 - max 999)  
 **-MaxHP:** 3 (min 1 - max 20)  
 **-S:** 2 (min - max 4)  
+
+###Camera
+The camera will follow the player until one of the borders of the camera reach one of the map’s borders, so the camera will be always inside the map and won’t show black spaces. 
+
+###Phasing events (changing scenes)
+Changing rooms will be through doors or stairs (inside the dungeon), when the player changes the room the screen will fade to black, and then the next scene will be displayed. 
+
+In the overworld when the player reaches a border of the screen that connects with another chunk of the map, the camera will follow the player to the next chunk.
