@@ -70,7 +70,7 @@ Size = n x 2
 These Blocks can't be steppd on by the player but are walkable for Flying Entities.  
 Size = n x 1  
 
-[imgur](blob:http://imgur.com/e787d1d9-0a86-43de-b736-2bd4ada3b284)
+![](http://i.imgur.com/aMtuGAt.png)
 
 ###-Doorways:
 Doorways are a special type of block. They are Walkable blocks that trigger Phasing events.  
