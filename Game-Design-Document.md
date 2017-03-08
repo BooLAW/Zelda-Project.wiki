@@ -23,18 +23,18 @@ Player must look to improve his odds of surviving, to do so he must be engaged t
 #Gameplay
 ##Player
 ###Stats
-**-Power:**Determines Attack damage towards enemies.
-**-Speed:**Determines the Player's movement speed.
-**-Max Hp:**Determines the Player's maximum hit points.
+**-Power:**Determines Attack damage towards enemies.  
+**-Speed:**Determines the Player's movement speed.  
+**-Max Hp:**Determines the Player's maximum hit points.  
 
 ###Inventory
-**-Bombs** Max 09
-**-Rupees** Max 99 **->** 300 w\Upgraded Back of rupees
-**-Arrows** Max 99
-**-Keys** Max 99
-**-Boss Keys**
+**-Bombs** Max 09  
+**-Rupees** Max 99 **->** 300 w\Upgraded Back of rupees  
+**-Arrows** Max 99  
+**-Keys** Max 99  
+**-Boss Keys**  
 
 ###Base Stats
-**-P:** 1 (min 0.3 - max 999)
-**-MaxHP:** 3 (min 1 - max 20)
-**-S:** 2 (min - max 4)
+**-P:** 1 (min 0.3 - max 999)  
+**-MaxHP:** 3 (min 1 - max 20)  
+**-S:** 2 (min - max 4)  
