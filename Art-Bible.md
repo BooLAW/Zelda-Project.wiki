@@ -14,6 +14,8 @@ The original game utilizes two diferent worlds, the Light world and the Dark wor
 
 ## Sprites
 
+The sprites of the game aren't that complicated or complex. Even though, the game uses sprites that are well defined and are easy to distinguish, these don't have that much of pixels on them. So, when creating sprites for new features like characters, items, enemies and so on, from the concept art done before starting the sprites, these shouldn't be that complex.  
+
 ### Link:							
 
 Link with shield / Walking with shield / Link / In the water / Walking / Falling / Charging spin attack / Spin attack / Lifting and object / Pushing an object / Charge attack / Normal attack / Link with bow / Link with hammer / Link with wand / Link with boomerang / Link with hook / Link with bug net / Sword and shield variations	
