@@ -176,6 +176,9 @@ With rupees the player will be able to buy upgrades and weapons in the store bui
 
 ##Levels
 Level design is still on progress, but here’s the main features that will be in each kind of level.
+
+![](http://imgur.com/4V4rp3K.png)
+
 ###Overworld
 The overworld will work as a HUB, connecting the dungeon, the store and the character’s home. 
 ###Dungeon Levels
