@@ -1,4 +1,4 @@
-#IceCrew - TloZ: A _Dream_ to the Past
+# IceCrew - TloZ: A _Dream_ to the Past
 
 Our hero wakes up in a world where he must fight endlessly against foes and villain in order to obtain the memoirs that make up Hyrule’s hard-fought history. Princess Zelda is one of many prisoners locked up in the evil lord Ganon, where Link will have to venture in order to pursue his mission. But worry not that may all of this be just a dream.
 
