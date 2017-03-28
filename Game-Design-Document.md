@@ -178,21 +178,19 @@ With rupees the player will be able to buy upgrades and weapons in the store bui
 
 
 
-
-
 ### Overworld
 The overworld will work as a HUB, connecting the dungeon, the store and the character’s home. 
+![](http://imgur.com/4V4rp3K.png)
+
 ### Dungeon Levels
 Inside each dungeon there will be different floor created by several rooms, inside those levels there may be some puzzles (will be designed with the level), enemies with a simple AI, and items, rupees, lives...
 Rooms are pre generated from .xml files but the items inside will be randomly appearing (with some exceptions) on already given locations
 
-![](http://imgur.com/4V4rp3K.png)
 
 ### Link's Home
 Link’s home will act as a respawn after death or win, so will be the beginning point for the game. 
 
-### Inside the dungeon
-This is the display of the first floor.
+
 
 # Story
 At the beginning of the game Link has a dream in which he sees princess Zelda in danger. (so the objective is given to the player from the very beginning). When Link arrives to Zelda’s castle discovers that it has been overtaken by monsters. Whenever the player is killed, everything will be considered as a dream, so the cycle won’t end until Link rescues princess Zelda from Ganon and Save Hyrule from that eternal cycle. 
