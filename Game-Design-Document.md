@@ -185,15 +185,14 @@ The overworld will work as a HUB, connecting the dungeon, the store and the char
 ### Dungeon Levels
 Inside each dungeon there will be different floor created by several rooms, inside those levels there may be some puzzles (will be designed with the level), enemies with a simple AI, and items, rupees, lives...
 Rooms are pre generated from .xml files but the items inside will be randomly appearing (with some exceptions) on already given locations
-![](http://imgur.com/XcWritw.png)
+![](http://imgur.com/398w6r0.png)
+![](http://imgur.com/SknwQ0X.png)
+![](http://imgur.com/fSanXfe.png)
+![](http://imgur.com/2NK6yOo.png)
+![](http://imgur.com/WTkwhdw.png)
 
-### Link's Home
-Link’s home will act as a respawn after death or win, so will be the beginning point for the game. 
-![](http://imgur.com/L8qgSHB.png)
 
-### Shop
-Here you will be able to buy extra stuff you might need during your journey.
-![](http://imgur.com/uC3UfEN.png)
+
 
 
 # Story
