@@ -168,7 +168,7 @@ When an enmy is killed, there's a chance for it to drop one _Drop_ randomly.
 Enemies will spawn inside rooms when the player enters them for the first time. Enemies spawned will be determined by th epre-generated room.
 
 ##### Enemy Types
-![](http://i.imgur.com/9fF9I1d.png)
+![](http://i.imgur.com/RdGw2p3.png)
 
 ## Store
 During the game whenever the player is killed, rupees that he has gained are divided by two and will lose all upgrades and weapons. If the player wins, rupees, upgrades and weapons are maintained.  
