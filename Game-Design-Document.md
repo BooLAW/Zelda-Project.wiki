@@ -28,19 +28,17 @@ Player must look to improve his odds of surviving, to do so he must be engaged t
 **-Max Hp:**Determines the Player's maximum hit points.  
 
 ### Inventory
-**-Bombs** Max 09  
 **-Rupees** Max 99 **->** 300 w\Upgraded Back of rupees  
 **-Arrows** Max 99  
-**-Keys** Max 99  
 **-Boss Keys**  
 
 ### Base Stats
-**-P:** 1 (min 0.3 - max 999)  
-**-MaxHP:** 3 (min 1 - max 20)  
-**-S:** 2 (min - max 4)  
+**-P:** 30 (min 10 - max 100)  
+**-MaxHP:** 3 (min 1 - max 12)  
+**-S:** 2.5 (min 1.5 - max 4)  
 
 ### Camera
-The camera will follow the player until one of the borders of the camera reach one of the map’s borders, so the camera will be always inside the map and won’t show black spaces. 
+The camera will follow the player or be fixed on a point depending on the scene he is in.
 
 ### Phasing events (changing scenes)
 Changing rooms will be through doors or stairs (inside the dungeon), when the player changes the room the screen will fade to black, and then the next scene will be displayed. 
@@ -62,13 +60,7 @@ Variable Sizes.
 
 ### -Unwalkable:
 This Blocks cannot be stepped in by the Player.
-They will trigger Block-Type Collisions.  
-**-Tall Blocks:**  
-These Blocks can't be stepped on by any entity.  
-Size = n x 2  
-**-Short Blocks**  
-These Blocks can't be steppd on by the player but are walkable for Flying Entities.  
-Size = n x 1  
+They will trigger Block-Type Collisions. 
 
 ![](http://i.imgur.com/aMtuGAt.png)
 
@@ -79,12 +71,9 @@ On each room there are from 1 to 4 Doorways and they are position on the center 
 ## Entities
 ### Drops
 Drops are entities that will grant an amount of items to the player when stepped on, then dissappearing. They are walkable by default.
-**-Bombs:** Placed and then explode after 3 seconds. Deal Power x 10 damage within 1 tile of the explosion on any direction. Can damage player (for 1 Hp).  
 **-Rupees:** Main in-game currency. Maintained after Death. Used to buy Objects in the Shop.  
 **-Hearts:** +1 HP (Unless already Max HP)  
 **-Life Potions:** +3 HP ("")  
-**-Arrows:** Use 1 every time the Bow is Shot. (Max 99)  
-**-Keys:** Use 1 when opening (Interacting) a Locked Chest.  
 **-Dungeon Key:** Dungeons will require a variable number of them to be opened (they are not spend, but act as a progress meter). They are only dropped by Bosses when beaten for the first time, or they may be given by NPCs for completeling sidequests.  
 
 ### Upgrades:
@@ -118,25 +107,16 @@ The player is able to move around the map in 8 directions (North, East, South, W
 The Player is able to approach different Entities and interact with them (talk, activate,...) in order to trigger various events.   
 ### Buy: 
 The player will be able to buy items having to exchange its earned rupees. **Store** in-detail explanation.   
-### Push Objects: 
+### Push Objects(REMOVED): 
 Pushed by simple collision. This only applies to _movable_ Blocks. Mostly used in puzzles, it does not allow for diagonal movement.   
-### Grab & Throw: 
+### Grab & Throw(REMOVED): 
 The Player will be able to grab _grabbable_ entities and throw them afterwards (by _interacting_).   
-### Puzzles: 
+### Puzzles(REMOVED): 
 In order to break the combat cycle, but without slowing the action flow. The puzzles will act as aeither tension relievers.   
 ![](http://i.imgur.com/T0L5hPk.png)
 
 ## Entities
 Entities are the elemnts that fill the world map.
-### Objects
-#### Interactables
-These objects can be interacte with by the player.    
-**-Breakable:** They can be destroued by x number of damage. Might give _Drops_ regardign a certain probability from the drops list.   
-**-Movable:** They can be _Pushed_ by the Player.   
-**-Grabbable:** These Entities can be _Grabbed & Thrown_.  
-**-Usable:** Can be _Interacted_ with.
-![](http://i.imgur.com/04PQFQr.png)
-
 ### Enemies
 #### Stats
 **-Power:** defines how much damage they deal to the player.   
@@ -171,16 +151,9 @@ Enemies will spawn inside rooms when the player enters them for the first time. 
 ![](http://i.imgur.com/RdGw2p3.png)
 
 ## Store
-During the game whenever the player is killed, rupees that he has gained are divided by two and will lose all upgrades and weapons. If the player wins, rupees, upgrades and weapons are maintained.  
-With rupees the player will be able to buy upgrades and weapons in the store building on the _Overworld_. 
-
+The first room on every scene will let the player chose between some objects at a price to adjust to their process and reward exploration.
 ## Levels
-
-
-
-### Overworld
-The overworld will work as a HUB, connecting the dungeon, the store and the character’s home. 
-![](http://imgur.com/5tmzyd0.png)
+The level to play will be selected by th eplayer from a menu on the main screen. All levels can be played except one: The boss dungeon, which act as the ending dungeon that will only open after collecting 3 dungeon keys.
 
 ### Dungeon Levels
 Inside each dungeon there will be different floor created by several rooms, inside those levels there may be some puzzles (will be designed with the level), enemies with a simple AI, and items, rupees, lives...
@@ -210,17 +183,10 @@ At the beginning of the game Link has a dream in which he sees princess Zelda in
 **Left Arrow Key:** Left    
 **Down Arrow Key:** Down   
 **Right Arrow Key:** Right   
-**Q:** Change Weapon to previous  
-**E:** Change Weapon to next  
-
-## Use:
-**Spacebar:** Use Bomb  
-
-## Interact:
-**C:** Talk, Opne Chests, Grab,...   
+**RCtrl:** Dash  
 
 ## UI:
-**Left Shift:** Open Inventory  
-**P:** Pause  
+**TAB:** Open Inventory  
+**ESC:** Pause Menu  
 
 [**BACK TO HOMEPAGE**](https://github.com/BooLAW/Zelda-Project/wiki)
