@@ -1,8 +1,8 @@
-#Code Technical Document
+# Code Technical Document
 
 
 
-###1.Github:
+### 1.Github:
 
 ○	**Commit Name**: the name of the commit has to be self explanatory, and needs to explain the area of work and see if it’s a WiP* commit or a TF* commit specifying it at the end of the commit name.
 
@@ -16,7 +16,7 @@ Example: “Sprites Polish WiP”
 *WiP means work in progress, we will put this while a task it’s in the in Progress column of trello.
 *TF means task finished, once we’ve done that 
 
-###2.Code Style: 
+### 2.Code Style: 
 
 2.1 **Functions**: for the name use capital letters only in the beginning of a word, if there are functions that affect the same part of the code try to use a similar structure in both functions.
 
@@ -58,7 +58,7 @@ Multiply(y,x)
 }
 
 
-###3.Version List
+### 3.Version List
 	
 v0.1:Basic Movement, collision boxes, pathfinding basic UI for the first scene
 
@@ -83,14 +83,14 @@ v0.9.5:Beta
 v1.0: The 1.0 version will be the gold version, it will be the release the last day with all bugs fixed.
 
 
-###4.Performance Budgets 
+### 4.Performance Budgets 
 In order to keep the game working properly we have to set how the engine is going to work and use the performance resources, to keep our game working around the 80 FPS, to do that we have to cap the work that every module does.
 
-###5.Target Hardware: 
+### 5.Target Hardware: 
 
 The game is though to be played in PC, the player will only need a simple keyboard or a controller to play the game.The operating system of the game will be from windows XP to Windows 10.
 
-###6.Branching Policy: 
+### 6.Branching Policy: 
 
 The project will be divided in 5 branches and an extra one if we have a lot of features work to do, the workflow is the next one, the code will be updated in the develop branch, and in order to don’t accumulate many features in the features branch every 2 or 3 features we will add this features(art,effects,audio,...) to the develop branch.
 
@@ -101,7 +101,7 @@ Another branch will be the master/version branch, there we will have every versi
 ![](http://imgur.com/nCJmVxA.png)
 
 
-###7.Changelist
+### 7.Changelist
 v0.1:In this version we will have a 2 scenes the Menu scene and a scene with a big texture room in the background, and columns in this room. Our character will be there, the player will be able to move it around colliding with the walls and with the columns, the basic attack and walking animations will be done.
 
 v0.2: In this version we will change the room texture for a town, with our character’s house, we will be able to get in and out, some NPCs or enemies will be placed around in order to collide with them.
@@ -124,11 +124,11 @@ v0.9.5:Beta, in this phase we will focus on fixing all the bugs before the gold 
 
 v1.0: The 1.0 version will be the gold version, it will be the release the last day with all bugs fixed.
 
-###8.Build delivery method
-
+### 8.Build delivery method
+ 
 When the core of the game has been implemented into the project, we will start using AppVeyor to build the releases. This tool allows us to test that the code does compile, select a few elements to upload and upload directly to GitHub with different tags that allows for easy identification of the builds delivered.
 
-#UML link
+# UML link
 Here i have brief explanation of how entities will work, the rest of the code will work around an own 2D engine.
 [*Entity Manager UML link*](http://imgur.com/z2cBQgE)
 
