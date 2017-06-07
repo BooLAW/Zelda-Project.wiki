@@ -150,6 +150,41 @@ Enemies will spawn inside rooms when the player enters them for the first time. 
 ##### Enemy Types
 ![](http://i.imgur.com/RdGw2p3.png)
 
+### Agahnim Boss Fight  
+Agahnim is the final Boss inside the 'Agahnim Castle' Dungeon.  
+This fight consists in 4 phases:
+  **- Phase 01:**  
+      In this phase Agahnim will do different events.
+          **Charge->Miniball->Charge->Miniball->Charge->Ball->Move**  
+      Stats:  
+        **Hp:** 3  
+        **Speed:** 3  
+        **Power:** 1  
+  
+  **- Phase 02:**  
+      This is similar to Phase 01 but two Agahnim clones appear to help him.  
+      Those Clones will follow the same Ai as agahnim but will only shoot Miniballs.  
+      Stats:  
+        **Hp:** 3  
+        **Speed:** 3  
+        **Power:** 1  
+  
+  **- Phase 03:** 
+      Same as Phase 02 but clones will now shoot Bounceable Balls and now they are the player's objective.
+      At the same time, Agahnim will go from left to right on the top of the room and shoot Lightnings (2 Hp Damage) for 2 seconds.  
+      Stats:  
+        **Hp:** 3  
+        **Speed:** 3  
+        **Power:** 1  
+  
+  **- Phase 04:**  
+      Agahnim goes on a rampage. He will just **Charge->BBall** as he moves.  
+      Stats:  
+        **Hp:** 1  
+        **Speed:** 4  
+        **Power:** 1  
+  
+
 ## Store
 The first room on every scene will let the player chose between some objects at a price to adjust to their process and reward exploration.
 ## Levels
